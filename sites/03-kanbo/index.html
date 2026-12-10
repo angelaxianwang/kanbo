@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" class="is-instant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1440, initial-scale=1">
+  <title>Kanbo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app" data-id="app">
+
+    <aside class="sidebar" data-id="sidebar">
+      <button class="ws-switcher" data-id="workspace-switcher" type="button"></button>
+      <nav class="sb-section" data-id="sidebar-nav"></nav>
+      <div class="sb-label" data-id="sidebar-projects-label"><span class="sb-text">Projects</span></div>
+      <nav class="sb-section" data-id="sidebar-projects"></nav>
+      <div class="sb-spacer"></div>
+      <button class="sb-item sb-toggle" data-id="sidebar-toggle" type="button" aria-label="Collapse sidebar"></button>
+    </aside>
+
+    <main class="main" data-id="main">
+      <header class="board-header" data-id="board-header"></header>
+      <section class="board" data-id="board"></section>
+    </main>
+  </div>
+
+  <!-- Detail drawer -->
+  <div class="scrim" data-id="drawer-scrim"></div>
+  <aside class="drawer" data-id="drawer" aria-hidden="true">
+    <div class="drawer-top">
+      <span class="drawer-status" data-id="drawer-status"></span>
+      <button class="icon-btn" data-id="drawer-close" type="button" aria-label="Close"></button>
+    </div>
+    <div class="drawer-body" data-id="drawer-body"></div>
+  </aside>
+
+  <!-- New task modal -->
+  <div class="modal-overlay" data-id="modal-overlay">
+    <form class="modal" data-id="modal-new" autocomplete="off">
+      <div class="modal-head">
+        <h2 class="modal-title">New task</h2>
+        <button class="icon-btn" data-id="modal-close" type="button" aria-label="Close"></button>
+      </div>
+      <label class="field">
+        <span class="field-label">Title</span>
+        <input class="input" data-id="modal-title-input" name="title" required placeholder="What needs doing?">
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span class="field-label">Tag</span>
+          <select class="input select" data-id="modal-tag-select" name="tag"></select>
+        </label>
+        <label class="field">
+          <span class="field-label">Assignee</span>
+          <select class="input select" data-id="modal-assignee-select" name="assignee"></select>
+        </label>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" data-id="modal-cancel" type="button">Cancel</button>
+        <button class="btn btn-primary" data-id="modal-submit" type="submit">Create task</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" data-id="toast" role="status" aria-live="polite">
+    <span class="toast-icon" data-id="toast-icon"></span>
+    <span class="toast-text" data-id="toast-text"></span>
+  </div>
+
+  <script src="state.js"></script>
+  <script src="app.js"></script>
+  <script src="../../harness/recorder.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+/* Recorder harness stub. Replace with the real recorder. */
